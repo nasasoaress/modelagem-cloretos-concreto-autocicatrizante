@@ -1,4 +1,4 @@
-# Modelagem Computacional de Difusão de Cloretos, Autocicatrização e Confiabilidade Estrutural
+# Modelagem computacional de difusão de cloretos, autocicatrização e confiabilidade Estrutural
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
